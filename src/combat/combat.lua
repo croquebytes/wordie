@@ -1,0 +1,3 @@
+Combat = {}
+
+return Combat

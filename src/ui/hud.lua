@@ -1,0 +1,3 @@
+HUD = {}
+
+return HUD
